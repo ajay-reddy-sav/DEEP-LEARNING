@@ -10,7 +10,6 @@ from sklearn.metrics import mean_absolute_error
 from sklearn.metrics import mean_squared_error
 from sklearn.metrics import r2_score
 
-# Step 1: Generate sample datase
 np.random.seed(42)
 
 X = 2 * np.random.rand(100, 1)
